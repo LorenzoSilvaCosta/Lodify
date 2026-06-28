@@ -1,0 +1,125 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1")
+
+[node name="UI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="UI"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07, 0.05, 0.13, 1)
+
+[node name="HBox" type="HBoxContainer" parent="UI"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ClickPanel" type="VBoxContainer" parent="UI/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+theme_override_constants/separation = 12
+
+[node name="ScoreLabel" type="Label" parent="UI/HBox/ClickPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 1
+text = "0 pontos"
+theme_override_font_sizes/font_size = 44
+theme_override_colors/font_color = Color(0.95, 0.9, 1.0, 1)
+
+[node name="SPSLabel" type="Label" parent="UI/HBox/ClickPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 1
+text = "0.0 por segundo"
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.65, 0.6, 0.8, 1)
+
+[node name="Spacer1" type="Control" parent="UI/HBox/ClickPanel"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 16)
+
+[node name="ClickButton" type="Button" parent="UI/HBox/ClickPanel"]
+layout_mode = 2
+size_flags_horizontal = 8
+custom_minimum_size = Vector2(210, 210)
+text = "🍪"
+theme_override_font_sizes/font_size = 90
+
+[node name="Spacer2" type="Control" parent="UI/HBox/ClickPanel"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 16)
+
+[node name="ClickPowerLabel" type="Label" parent="UI/HBox/ClickPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 1
+text = "+1 por clique"
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.55, 0.95, 0.55, 1)
+
+[node name="UpgradePanel" type="VBoxContainer" parent="UI/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="UpgradesTitle" type="Label" parent="UI/HBox/UpgradePanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 1
+text = "Melhorias"
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0.88, 0.75, 1.0, 1)
+
+[node name="Separator" type="HSeparator" parent="UI/HBox/UpgradePanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Upgrade0" type="Button" parent="UI/HBox/UpgradePanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 75)
+text = "Cursor [0]\nCusto: 15  |  +0.1/s"
+
+[node name="Upgrade1" type="Button" parent="UI/HBox/UpgradePanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 75)
+text = "Fazenda [0]\nCusto: 100  |  +0.5/s"
+
+[node name="Upgrade2" type="Button" parent="UI/HBox/UpgradePanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 75)
+text = "Mina [0]\nCusto: 1.10K  |  +5.0/s"
+
+[node name="Upgrade3" type="Button" parent="UI/HBox/UpgradePanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 75)
+text = "Fabrica [0]\nCusto: 12.00K  |  +47.0/s"
+
+[node name="Upgrade4" type="Button" parent="UI/HBox/UpgradePanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 75)
+text = "Banco [0]\nCusto: 130.00K  |  +260.0/s"
